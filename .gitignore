@@ -1,0 +1,12 @@
+/.vscode
+/build
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+data/
+*.h5
+*.mat
+*.npy
+*.npz

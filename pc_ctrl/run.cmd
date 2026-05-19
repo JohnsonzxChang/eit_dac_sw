@@ -1,0 +1,1 @@
+ C:\Users\thlab\.conda\envs\VIZ\python.exe  eit_dac_gui.py
